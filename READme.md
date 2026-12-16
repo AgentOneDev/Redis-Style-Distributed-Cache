@@ -31,17 +31,21 @@ Get(user, ip, token, resource):
 
 
 # Complexity
+(n = no. of entries in one node, v = total ring virtual positions (nodes × 50))
 
-n = no. of entries in one node
-v = total ring virtual positions (nodes × 50)
+1. Build ring (newLayout) - Randomized quicksort at O(v log v)
 
-Build ring (newLayout) - Randomized quicksort at O(v log v)
-Route a key (pick) - SHA-256 + binary search at O(log v)
-Look up an entry (GetCache) - Hash map + linked list at O(1)
-Insert an entry (CacheInsert) - Map + list + heap push at O(log n) 
-Evict LRU  - linked list at O(1)
-Expire one entry (cleanUp) - Min-heap pop at O(log n)
-Add a node / rotate salt - building ring with quicksort at O(v log v)
+2. Route a key (pick) - SHA-256 + binary search at O(log v)
+
+3. Look up an entry (GetCache) - Hash map + linked list at O(1)
+
+4. Insert an entry (CacheInsert) - Map + list + heap push at O(log n)
+
+5. Evict LRU  - linked list at O(1)
+
+6. Expire one entry (cleanUp) - Min-heap pop at O(log n)
+
+7. Add a node / rotate salt - building ring with quicksort at O(v log v)
 
 
 # Key Takeaways
