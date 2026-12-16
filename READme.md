@@ -1,6 +1,6 @@
 # Redis-Style Distributed Cache
 
-A small Go program that shows how a distributed in-memory cache such as Redis works, 
+A small Go program that shows how a distributed in-memory cache such as Redis works, with an added implemented security algorithm
 
 Problem 1: Routes each request to the right cache node/server within a ring. 
 Algorithms used - randomized quicksort & binary search
