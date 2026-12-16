@@ -12,9 +12,9 @@ Algorithms used - doubly linked list (LRU) & min-heap priority queue (TTL)
 
 Go 1.24 or newer
 
-go vet .          # checks for mistakes
+go vet .                                                  # checks for mistakes
 
-go build .        # compiles the program
+go build .                                                # compiles the program
 
 `main()` is intentionally empty, so the built program runs and exits without output. To generate output, a simulation using pre-defined data for user searches or fetching from a real database would be defined.
 
