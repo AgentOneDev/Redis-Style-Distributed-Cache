@@ -13,9 +13,9 @@ import (
 )
 
 const (
-	maxSearchStaleness = 200 * time.Millisecond 
-	virtualNodes       = 50                     
-	minRotateInterval  = time.Hour             
+	maxSearchStaleness = 200 * time.Millisecond
+	virtualNodes       = 50
+	minRotateInterval  = time.Hour
 )
 
 // Generic refusal that doesn't reveal which node or why
