@@ -77,14 +77,3 @@ This can also be fixed by giving each worker its own channel - avoids workers re
 2. Efficiency in combining structures to avoid overloading a single structure / for more efficient operations (e.g.map + list, map + heap)
 3. Randomness can guard against worst-case inputs (quicksort) and against attackers (salt, rotation timings).
 
-
-# References
-# Go documentation
-- [container/heap](https://pkg.go.dev/container/heap) · [container/list](https://pkg.go.dev/container/list)
-- [crypto/rand](https://pkg.go.dev/crypto/rand) · [crypto/sha256](https://pkg.go.dev/crypto/sha256) · [encoding/binary](https://pkg.go.dev/encoding/binary)
-- [math/rand/v2](https://pkg.go.dev/math/rand/v2) · [sync](https://pkg.go.dev/sync) · [time](https://pkg.go.dev/time)
-- [Data race detector](https://go.dev/doc/articles/race_detector)
-
-# Redis documentation
-- [Key eviction](https://redis.io/docs/latest/develop/reference/eviction/)
-- [Redis scalability: clustering, sharding & hash slots](https://redis.io/tutorials/operate/redis-at-scale/scalability/)
